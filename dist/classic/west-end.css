@@ -1,0 +1,229 @@
+/* A warm paper ground, the House's blue, and a restrained red from its wordmark. */
+body.we-redesign {
+  --paper: #fffaf0; --ink: #182d38; --blue: #095a72; --red: #a33829;
+  --rule: #c9c6ba; --aqua: #c8ebeb; --sans: "Open Sans",system-ui,sans-serif;
+  --serif: Georgia,"Times New Roman",serif;
+  background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans);
+}
+html.responsive body#top.we-redesign, #top.we-redesign #wrap_all {width: 100%; max-width: none!important; margin: 0; overflow: clip}
+.we-redesign #main {background: var(--paper)}
+.we-redesign :is(.we-width,.nh-story-inner,.nh-chapters,.nh-index,.nh-contact) {
+  width: min(90%, 80rem); margin-inline: auto;
+}
+.we-redesign .classic-bar {background: var(--ink)}
+.we-redesign .classic-bar > div, .we-redesign .classic-mainbar {width: min(92%,86rem); max-width: none}
+.we-redesign .classic-mainbar {min-height: 4.6rem}
+.we-redesign .classic-header {border-bottom: 1px solid var(--rule)}
+.we-redesign .classic-logo {flex-basis: 15.25rem; gap: .6rem}
+.we-redesign .classic-logo .nh-symbol {width: 22%}
+.we-redesign .classic-logo .nh-wordmark {width: 73%}
+.we-redesign .classic-mainbar .classic-nav a {font-size: .86rem}
+.we-redesign #main :is(.we-heading,.we-programs,.we-bulletin,.we-milestone,.we-advocacy,.we-team,.we-reading,.nh-story-head) :is(h1,h2,h3) {
+  color: var(--ink); font-family: var(--serif); font-weight: 500;
+  text-transform: none; letter-spacing: -.045em; line-height: 1.03;
+}
+.we-redesign #main :is(.we-heading,.nh-story-head) h1 {font-size: clamp(2.8rem,5.6vw,5.8rem); margin: 0}
+.we-redesign #main :is(.we-programs,.we-bulletin) h2 {font-size: clamp(2.1rem,4vw,3.9rem); margin: 0}
+.we-redesign #main .we-kicker, .we-redesign #main .nh-story-head .nh-kicker {
+  display: flex; align-items: center; gap: .7rem; color: var(--red); font: 750 .82rem/1.4 var(--sans);
+  letter-spacing: .13em; text-transform: uppercase; margin: 0 0 1.4rem;
+}
+.we-kicker::before, .we-redesign .nh-story-head .nh-kicker::before {
+  content: ""; width: 1.65rem; height: 3px; background: currentColor; flex: none;
+}
+.we-redesign #main .we-text-link, .we-redesign #main .we-notice a, .we-redesign #main .nh-report a {
+  color: var(--blue); font: 720 1rem/1.45 var(--sans); text-decoration: underline; text-underline-offset: .26em; text-decoration-thickness: 1.5px;
+}
+.we-notice {background: #f1e8cc; border-block: 1px solid #d7c99f}
+.we-notice > div {display: flex; align-items: baseline; gap: 1.4rem; padding-block: .85rem}
+.we-notice strong {color: var(--ink); letter-spacing: .065em; text-transform: uppercase; font-size: .78rem}
+.we-notice time {color: #554c39; font-size: .89rem}
+.we-redesign #main .we-notice a {color: var(--ink); font-size: .98rem}
+.we-programs, .we-program-body {padding-block: clamp(2rem,4vw,4rem)}
+.we-title-row {display: flex; gap: 1rem; align-items: baseline; justify-content: space-between; margin-bottom: 1.4rem}
+#top .we-strip {max-width: none; background: transparent; margin: 0; overflow: visible}
+#top .we-strip .classic-track {gap: .22rem; min-height: clamp(17rem,28vw,25rem); border-radius: .15rem; isolation: isolate}
+#top .we-strip .classic-panel {border: 0; background: #263743; color: white; box-shadow: none}
+#top .we-strip .classic-panel::before {background: linear-gradient(to top, #0b1e2af5 0%, #0b1e2ab3 26%, #0b1e2a08 66%); z-index: -1}
+#top .we-strip .classic-panel img {filter: saturate(.18); transform: none; transition: filter .3s, transform .45s}
+#top .we-strip .classic-panel.is-current img, #top .we-strip .classic-panel:focus-visible img {filter: saturate(1); transform: scale(1.025)}
+#top .we-strip .classic-panel.is-current::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 -4px #ffd369,inset 1px 0 #ffde9680,inset -1px 0 #ffde9680;
+}
+#top .we-strip .classic-panel:focus-visible {outline: 4px solid #ffde65; outline-offset: -5px}
+#top .we-strip .classic-panel span {text-align: left; inset: auto .8rem 1rem; font: 650 clamp(.96rem,1.5vw,1.5rem)/1.12 var(--sans); letter-spacing: -.025em; text-shadow: 0 1px 4px #0008; overflow-wrap: normal; hyphens: auto}
+#top .we-strip .classic-slide-controls {position: static; transform: none; padding: .65rem 0 0; max-width: none; justify-content: end}
+#top .we-strip .classic-slide-controls button {width: 2.75rem; height: 2.75rem; background: transparent; color: var(--ink); border-radius: 0; border: 1px solid var(--rule); pointer-events: auto}
+#top .we-strip .classic-slide-controls button:hover {background: var(--aqua)}
+#top .we-strip .nh-panel-progress {flex: 0 1 auto; gap: .22rem}
+#top .we-strip .nh-panel-progress i {border-radius: 0; background: #b8bdba; height: .2rem; width: .55rem}
+#top .we-strip .nh-panel-progress i.active {background: var(--blue); width: 1.4rem}
+@media(min-width: 768px) {
+  #top .we-strip .classic-panel {flex: 1 1 0; margin-left: -.25rem}
+  #top .we-strip .classic-panel:first-child {margin-left: 0}
+  #top .we-strip .classic-panel.is-current {flex-grow: 2.15}
+}
+.we-bulletin {padding: 3rem 0; display: grid; grid-template-columns: 1.25fr .75fr; gap: 5%; border-top: 1px solid var(--rule)}
+.we-redesign #main .we-bulletin h2 {font-size: clamp(1.8rem,3vw,2.7rem); margin-bottom: 1rem}
+.we-bulletin aside {background: var(--aqua); padding: 2rem; align-self: start; border-top: 4px solid var(--blue)}
+.we-bulletin aside a {display: block; color: var(--blue); margin-top: 1rem}
+.we-news-row {display: flex; align-items: center; gap: 1rem; padding: .85rem 0; border-top: 1px solid var(--rule); text-decoration: none}
+.we-news-row img {width: 4rem; height: 4rem; object-fit: cover}
+.we-news-row :is(strong,small) {display: block; color: var(--ink)}
+.we-news-row small {font-size: .85rem}
+.we-news-row:hover strong {text-decoration: underline}
+.we-heading, .we-redesign .nh-story-head {background: var(--paper); border-bottom: 1px solid var(--rule)}
+.we-heading > div, .we-redesign .nh-story-inner {padding-block: clamp(2.4rem,4.5vw,4.75rem)}
+.we-heading .we-kicker, .we-redesign #main .nh-story-head .nh-kicker {margin-bottom: .8rem}
+.we-redesign #main .nh-story-head .nh-deck {color: var(--ink)}
+.we-redesign .nh-story-head::after,.we-redesign .nh-stroke {display: none}
+.we-redesign #main .nh-story-head h1 {color: var(--ink); text-shadow: none; max-width: 20ch}
+.we-redesign #main .nh-about-head {background: linear-gradient(90deg,#fffaf0 29%,#fffaf0ed 46%,#fffaf047 68%,transparent),url('/media/review-image-placeholder.svg') 65% 40% / cover}
+.we-redesign #main .nh-about-head .nh-deck {max-width: 38ch}
+.we-redesign #main .nh-about-head h1 {max-width: 15ch}
+.we-redesign #main .nh-index {margin-block: 1.6rem}
+.we-redesign #main .nh-index a {background: var(--paper); color: var(--ink); padding-block: 1.1rem; border-bottom: 3px solid var(--blue)}
+.we-redesign #main .nh-index a:is(:hover,:focus-visible) {background: var(--ink); color: white}
+.we-redesign #main .nh-chapter {grid-template-columns: .85fr 1.15fr}
+.we-redesign #main .nh-chapter-head {min-height: clamp(16rem,26vw,23rem)}
+.we-redesign #main .nh-chapter-head h2 {font-family: var(--serif); font-size: clamp(2rem,3vw,3rem)}
+.we-redesign #main .nh-chapter-copy .nh-point {border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: transparent; padding-left: 0}
+.we-redesign #main .nh-report {display: flex; flex-wrap: wrap; gap: 1.2rem}
+.we-redesign #main .we-reading, .we-redesign #main .nh-prose {max-width: 68ch}
+.we-reading {margin: 2rem auto 0}
+.we-redesign #main .we-reading h2, .we-redesign #main .nh-prose h2 {font: 550 clamp(1.5rem,2.5vw,2.45rem)/1.2 var(--serif); margin-block: 2rem .65rem; border: 0}
+.we-reading :is(p,li) {line-height: 1.7}
+.we-advocacy {display: grid; grid-template-columns: 1fr 1.2fr; align-items: start; gap: 5%; padding-block: 2.5rem}
+.we-advocacy figure {margin: 0; position: sticky; top: 1rem}
+.we-advocacy figure img {width: 100%; height: auto; border-bottom: .35rem solid var(--blue)}
+.we-advocacy section {border-top: 1px solid var(--rule); padding: 1.3rem 0}
+.we-redesign #main .we-advocacy h2 {font-size: clamp(1.5rem,2.5vw,2.1rem)}
+.we-related, .we-contents {display: flex; flex-wrap: wrap; gap: .7rem 1.4rem; border-block: 1px solid var(--rule); padding: 1.2rem 0; margin-block: 1.45rem}
+.we-related a, .we-contents a {color: var(--blue); text-decoration: underline; text-underline-offset: .2em}
+.we-redesign #main .nh-resource {box-shadow: none; background: white; border: 0; border-left: 3px solid var(--blue); border-radius: 0}
+.we-redesign #main .nh-resource h2 {margin-top: 0}
+.we-redesign #main .nh-read-pending .nh-ink {background-size: 0% 100%}
+.we-history, .we-team {padding-block: clamp(1.7rem,4vw,3.8rem)}
+.we-history .iconbox_content {max-width: 65ch; margin: 0 auto 2rem; font-size: 1.1rem}
+.we-milestone {max-width: 76ch; margin-inline: auto; display: grid; grid-template-columns: minmax(8rem, .35fr) 1fr; column-gap: 2rem; border-top: 1px solid var(--rule); padding-block: 1.5rem}
+#main .we-milestone .timeline-date {grid-column: 1; color: var(--red); font-weight: 700; margin: 0}
+#main .we-milestone > :not(.timeline-date) {grid-column: 2}
+#main .we-milestone h2 {font-size: clamp(1.5rem,2.5vw,2rem); margin: 0}
+#main .we-milestone img {max-width: 100%; height: auto}
+.we-team-grid {display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2.25rem clamp(1rem,2.5vw,2rem); margin-block: 1.5rem 2.5rem}
+#top .we-team-grid .avia-team-member {margin: 0}
+#top #main .we-team-grid .team-img-container {margin: 0 0 .75rem!important; width: 100%!important; max-width: none; background: #e9e5dc; border-bottom: .2rem solid var(--blue)}
+#top .we-team-grid :is(.avia_image_team,.classic-portrait-placeholder) {display: block; width: 100%!important; max-width: none; height: auto!important; aspect-ratio: 4/5; object-fit: cover; object-position: center 28%; border-radius: 0}
+#top .we-team-grid .classic-portrait-placeholder {display: grid; background: #dcebef; margin-bottom: .75rem; border-bottom: .2rem solid var(--blue)}
+#top .we-team-grid .team-member-name {font: 540 clamp(1.15rem,2vw,1.7rem)/1.15 var(--serif); text-transform: none; color: var(--ink); letter-spacing: -.03em; margin: 0 0 .35rem; text-align: left}
+#top #main .we-team-grid .team-member-job-title {font: 650 .95rem/1.4 var(--sans); color: var(--blue); text-align: left}
+#top .we-team-grid .team-member-description {color: var(--ink); text-align: left; font-size: .92rem; overflow-wrap: anywhere}
+.we-team .avia_textblock {max-width: 72ch}
+.we-redesign :is(a,button):focus-visible {outline: 3px solid #0064a5; outline-offset: 3px}
+@media (max-width: 1000px) {
+  .we-team-grid {grid-template-columns: repeat(3,minmax(0,1fr))}
+}
+@media (max-width: 767px) {
+  .we-redesign .classic-mainbar {min-height: 3.8rem}
+  .we-redesign .classic-logo {flex-basis: 12rem}
+  .we-notice > div {display: grid; grid-template-columns: auto 1fr; gap: .2rem .9rem}
+  .we-notice a {grid-column: 1/-1}
+  .we-title-row {display: block}
+  .we-title-row a {display: inline-block; margin-top: .65rem}
+  #top .we-strip:has(.classic-track[data-deck]) {padding: 0}
+  #top .we-strip .classic-track[data-deck] {height: clamp(16.5rem,65vw,21rem); min-height: 0}
+  #top .we-strip .classic-track[data-deck] .classic-panel {inset-inline: 9%; border-radius: .15rem}
+  #top .we-strip .classic-track[data-deck] .classic-panel span {font-size: 1.45rem; max-width: 18ch; inset: auto 1rem 1.15rem}
+  .we-bulletin, .we-advocacy, .we-redesign #main .nh-chapter {grid-template-columns: 1fr; gap: 1.4rem}
+  .we-advocacy figure {position: static}
+  .we-redesign #main .nh-chapter-head {min-height: 13rem}
+  .we-redesign #main .nh-about-head {background: var(--paper)}
+  .we-bulletin {padding-block: 2rem}
+  .we-team-grid {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.65rem .85rem}
+  .we-milestone {display: block}
+  #main .we-milestone .timeline-date {margin-bottom: .6rem}
+}
+@media(prefers-reduced-motion: reduce) {
+  #top.we-redesign *, #top.we-redesign *::before, #top.we-redesign *::after {animation-duration: 0s!important; transition-duration: 0s!important; scroll-behavior: auto!important}
+}
+#top.we-redesign #socket {background: var(--ink); color: #fff; border: 0}
+#top.we-redesign #socket :is(a,.copyright) {color: #fff}
+#top.we-redesign #main .we-notice a {display: inline-flex; align-items: center; gap: .65rem}
+.we-notice img {width: 2rem; height: 2rem; object-fit: cover; border: 1px solid #c4bda5}
+#top.we-redesign #main .we-team-grid .team-member-job-title,
+#top.we-redesign #main .we-team .avia_textblock strong,
+#top.we-redesign #main .nh-point > strong {color: #18495d}
+#top.we-redesign #main #menu-programs a {color: #28494f}
+#top.we-redesign #main a.avia-button:not(.nh-resource-links a) {background-color: #0c5971; color: #fff}
+#top.we-redesign #main .we-team-grid :is(.classic-portrait-placeholder,.team-img-container) {
+  border-radius: 0; box-shadow: none; box-sizing: border-box; aspect-ratio: 4 / 5;
+  margin: 0 0 .75rem!important; width: 100%!important; overflow: hidden;
+}
+#top.we-redesign #main .we-team-grid .team-img-container img {height: 100%!important}
+#top.we-redesign #main .we-team-grid h2.team-member-name {font: 550 clamp(1.12rem,2vw,1.6rem)/1.2 var(--serif); letter-spacing: -.025em}
+#top.we-redesign #main .nh-chapter-copy .nh-list > .nh-point {background: transparent; border: 0; border-top: 1px solid var(--rule); border-radius: 0; padding: .85rem 0; margin: 0}
+#top.we-redesign #main .nh-chapter-copy .nh-pull {background: transparent; border: 0; padding: 0; font: 500 clamp(1.55rem,3.25vw,3.2rem)/1.23 var(--serif); color: var(--ink)}
+@media(max-width: 767px) {
+  #top .we-strip .classic-track:not([data-deck]) {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); min-height: auto}
+  #top .we-strip .classic-track:not([data-deck]) .classic-panel {min-height: 10rem; margin: 0}
+  #top .we-strip .classic-track:not([data-deck]) .classic-panel span {font-size: 1rem}
+  #top .we-strip:not(:has([data-deck])) .classic-slide-controls {display: none}
+  #top.we-redesign #main .we-notice img {display: none}
+}
+@media (min-width: 768px) and (max-width: 1000px) {
+  #top .we-strip .classic-panel:not(.is-current) span {font-size: .94rem; inset-inline: .35rem; overflow-wrap: anywhere}
+}
+#main .we-photo-track {display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: .4rem; scrollbar-width: thin}
+#main .we-photo-track img {width: 93%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; flex: none; scroll-snap-align: start}
+#main .we-photo-track img:last-child {width: 100%}
+.we-photo-controls {display: flex; gap: .8rem; align-items: center; justify-content: end; margin-top: .6rem; font-variant-numeric: tabular-nums}
+.we-photo-controls button {width: 2.75rem; height: 2.75rem; font-size: 1.4rem; border: 1px solid var(--rule); color: var(--ink); background: var(--paper); cursor: pointer}
+.we-photo-controls button:disabled {opacity: .5; cursor: default}
+.we-redesign #main .we-planning-head {display: grid; grid-template-columns: 1.1fr 1fr; align-items: stretch}
+.we-redesign .we-planning-head .nh-story-inner {width: auto; margin: 0; padding-inline: max(5vw,calc((100vw - 80rem)/2)) 1.5rem}
+.we-planning-head > img {width: 100%; height: 100%; object-fit: cover}
+@media (max-width: 767px) {
+  .we-redesign #main .we-planning-head {grid-template-columns: 1fr}
+  .we-planning-head > img {max-height: 12rem}
+}
+
+/* Homepage landmarks retained from the original House website. */
+.we-home .classic-header {border-bottom: 0}
+.we-home .classic-bar {background: #08738e}
+.we-home .classic-hero, .we-page-directory .classic-accordion {max-width: none}
+.we-home .classic-hero {width: 100%}
+.we-home .we-notice {border-top: clamp(1rem, 3.1vw, 3.25rem) solid #94dce4}
+.we-mobile-destination {display: none}
+#main .we-page-directory {clear: both; background: #fbfbfb}
+#main .we-page-directory header {padding: clamp(1.5rem,3vw,3rem) 1rem 1.4rem; text-align: center}
+#main .we-page-directory header p {margin: 0 0 .35rem; color: #52626a; font: 400 1.05rem/1.4 var(--sans)}
+#main .we-page-directory h2 {margin: 0; font: 450 clamp(1.7rem,2.7vw,2.85rem)/1.12 var(--sans); text-transform: uppercase; letter-spacing: -.025em}
+#main .we-page-directory h2 a {color: #162836; text-decoration: none}
+#main .we-page-directory h2 a:hover {text-decoration: underline}
+.we-home #main .we-page-directory .classic-accordion {background: #104d60}
+#top.we-home #socket {background: #086b86}
+@media (min-width: 1051px) {
+  .we-home .classic-bar > div, .we-home .classic-mainbar {width: 89%; max-width: 96rem}
+  .we-home .classic-bar > div {min-height: clamp(2rem,2.34vw,2.5rem)}
+  .we-home .classic-mainbar {min-height: clamp(5rem,6.35vw,6.8rem)}
+  .we-home .classic-logo {flex: 0 1 clamp(12rem,23vw,24rem); gap: 3%}
+  .we-home .classic-logo .nh-symbol {width: 25%; max-width: none}
+  .we-home .classic-logo .nh-wordmark {width: 71%; max-width: none}
+  .we-home .classic-mainbar .classic-nav a {font-size: clamp(.86rem,1.03vw,1.07rem)}
+}
+@media (min-width: 768px) {
+  .we-page-directory .classic-track {min-height: clamp(17rem,33.25vw,36rem)}
+  .we-page-directory .classic-slide-controls {max-width: 40rem}
+  .we-page-directory .classic-track .classic-panel span {font-size: clamp(1.1rem,1.45vw,1.55rem)}
+  .we-page-directory .classic-track .classic-panel.is-current span {font-size: clamp(1.4rem,2vw,2.1rem)}
+}
+@media (max-width: 767px) {
+  .we-home .classic-hero {aspect-ratio: auto; display: flex; flex-direction: column; background: #4bc7d9}
+  .we-home .classic-hero-photo {position: static; order: -1; width: 106%; max-width: none; height: auto; margin-left: -6%}
+  .we-home .classic-hero-actions {position: static; width: 100%; height: auto; grid-template-rows: repeat(3,auto)}
+  .we-home .classic-hero-actions a {display: flex; align-items: center; min-height: 3.45rem; padding-left: 5.45rem; color: #102c36; text-decoration: none; background: #4bc7d9; overflow: hidden}
+  .we-home .classic-hero-actions a:nth-child(2) {background: #57b000}
+  .we-home .classic-hero-actions a:nth-child(3) {background: #d72933; color: white}
+  .we-home .classic-hero-actions img {position: absolute; left: -.55rem; top: calc(50% - 1.85rem); width: 21.6rem; height: auto; max-width: none; clip-path: inset(0 75.8% 50% 9%)}
+  .we-home .we-mobile-destination {display: block; font: 800 1.04rem/1.2 var(--sans); text-transform: uppercase}
+}

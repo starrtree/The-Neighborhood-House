@@ -1,0 +1,122 @@
+/* The notice is a single linked sheet, mounted on a teal clipboard. */
+#main .nh-board {
+  padding: 1rem .85rem .95rem;
+  border-radius: .45rem;
+  background: #174e59;
+  box-shadow: inset 0 -4px #0d3640;
+}
+#main .nh-paper {
+  position: relative;
+  display: block;
+  padding: 2.5rem clamp(1rem, 2vw, 2rem) 1.5rem;
+  background: #fffdf3;
+  border-bottom: 3px double #c8c4b2;
+  color: #173a43;
+  text-decoration: none;
+}
+.nh-paper::before {
+  content: "";
+  position: absolute;
+  top: -.55rem;
+  left: 30%;
+  width: 40%;
+  height: .95rem;
+  border: 1px solid #677f85;
+  border-radius: .2rem;
+  background: linear-gradient(#e1e9e8, #9baeb1 65%, #c9d4d5);
+  box-shadow: 0 2px 2px #123c4638;
+}
+.nh-document-type {
+  display: block;
+  padding-bottom: .65rem;
+  border-bottom: 1px solid #94a7a1;
+  color: #47605b;
+  font: 700 .8rem/1.4 system-ui, sans-serif;
+  letter-spacing: .12em;
+}
+#main .nh-paper h2, #main .nh-location h1, #main .nh-chapter-head h2 {
+  margin: 1rem 0 .55rem;
+  font: 600 clamp(1.85rem, 3vw, 3.1rem)/1.05 Georgia, serif;
+  letter-spacing: -.035em;
+  text-transform: none;
+}
+#main .nh-paper p {font-size: 1.05rem; line-height: 1.45}
+.nh-document-link {display: inline-block; margin-top: 1rem; color: #08586b; font-weight: 700; text-decoration: underline; text-underline-offset: .24em}
+#main .nh-paper:is(:hover, :focus-visible) {background: #fff7d9}
+#main .nh-news {padding-top: 0}
+#main .nh-news .news-content {border-top: 1px solid #d3dfdd; padding-block: .8rem}
+#main .nh-news .news-headline {display: grid; grid-template-columns: 3.6rem 1fr; column-gap: .8rem; align-items: start; overflow: visible}
+#main .nh-news .news-thumb {grid-row: span 2; margin: 0; padding: 0; border: 0; width: 3.6rem; height: 3.6rem}
+#top #main .nh-news .news-thumb img {width: 100%; height: 100%; object-fit: cover}
+#main .nh-news .news-time {grid-column: 2; color: #54646a}
+#main .nh-about-head {
+  background: linear-gradient(90deg, #103849 7%, #103849ed 38%, #10384970),
+              url('/media/review-image-placeholder.svg') center 40% / cover;
+}
+.nh-about-head::after {display: none}
+#main .nh-index {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin: 1.8rem auto;
+  padding: 1px;
+  background: #bed0d1;
+}
+#main .nh-index span {grid-column: 1 / -1; background: #e8f1f0; color: #2a4d55; margin: 0; padding: .65rem 1rem}
+.classic-preview #main .nh-index a {
+  display: flex; align-items: center; min-height: 3.3rem;
+  padding: .7rem 1rem; border: 0; border-radius: 0; background: white; color: #155768;
+}
+.classic-preview #main .nh-index a:is(:hover, :focus-visible) {background: #155768; color: white}
+.nh-chapters, .nh-contact, .nh-giving {width: min(88%, 70rem); margin-inline: auto}
+.nh-chapter {
+  display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.55fr);
+  gap: clamp(1.25rem, 4vw, 3.75rem); padding: clamp(1.5rem, 4vw, 3.4rem) 0;
+  border-top: 1px solid #bfcecd; align-items: start;
+}
+.nh-chapter-head {
+  position: sticky; top: 1rem; isolation: isolate; display: grid; align-items: end;
+  background: #143e49; border-bottom: .25rem solid #e7ad49;
+  min-height: clamp(12rem, 22vw, 20rem); padding: 1.25rem;
+}
+#main .nh-chapter-head img {
+  position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover;
+}
+.nh-chapter-head::after {content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg,#092935f7, #173d4520 90%)}
+#main .nh-chapter-head h2, #main .nh-chapter-head strong {color: white; font-weight: 600; margin: 0; scroll-margin: 2rem}
+#main .nh-chapter-copy {width: 100%; min-width: 0}
+#main .nh-chapter-copy > :first-child {margin-top: 0}
+#main .nh-chapter-copy .nh-pull {padding: 0; background: none; border: 0; color: #183e49; font: 500 clamp(1.45rem,3vw,2.25rem)/1.4 Georgia,serif}
+#main .nh-report {margin: 0; padding: 1.5rem 0 3rem; border-top: 1px solid #bfcecd}
+#main .nh-report a, #main .nh-contact a {color: #075369; text-decoration: underline; text-underline-offset: .2em}
+.nh-contact {display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(1.25rem,4vw,4rem); padding-block: clamp(1.5rem,4vw,4rem); align-items: start}
+#main .nh-location {background: #e8f2f2; border-top: .35rem solid #187186; padding: clamp(1.25rem,3vw,2.25rem); font-size: 1rem}
+#main .nh-location h1 {margin-top: 0; color: #193e4b}
+#main .nh-location .classic-handoff {padding: .9rem 0 0}
+#main .nh-directory h2 {margin: 0 0 .8rem; color: #173e49; text-transform: none}
+.nh-directory dl {margin: 0}
+.nh-directory dl > div {display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 1rem; padding: .7rem 0; border-top: 1px solid #c2d2d3; font-size: 1rem}
+.nh-directory :is(dt, dd) {margin: 0}
+#main .nh-giving {max-width: 70ch; padding-block: 2rem 3rem; font-size: 1.07rem; line-height: 1.7}
+#main .nh-giving .classic-handoff {padding: 0 0 1rem; border-bottom: 1px solid #c2d2d3}
+#main .nh-giving .classic-handoff a {display: inline-block; background: #12596a; color: white; padding: .75rem 1.15rem; text-decoration: none; font-weight: 700}
+#main .nh-giving .classic-handoff a:hover {background: #113c4d}
+@media (max-width: 700px) {
+  .nh-contact, .nh-chapter {grid-template-columns: 1fr}
+  .nh-chapter-head {position: relative; top: auto; min-height: 11rem}
+  #main .nh-index {grid-template-columns: repeat(2, 1fr)}
+  .nh-directory dl > div {gap: .6rem}
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .nh-chapter-head img, .nh-chapter-copy > p, .nh-chapter-copy > ul > li {
+      animation: nh-appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 95%;
+    }
+    @keyframes nh-appear {
+      from {opacity: .92; transform: translateY(.45rem)}
+      to {opacity: 1; transform: none}
+    }
+  }
+}
